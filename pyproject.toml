@@ -1,0 +1,17 @@
+[project]
+name = "medical-insurance-diff-ledger"
+version = "0.1.0"
+description = "医保结算差异枚举台账：枚举HIS结算字段与医保平台回执字段的不可映射差异，生成差异台账+申诉材料草稿"
+requires-python = ">=3.8"
+dependencies = [
+    "pandas>=1.5",
+    "openpyxl>=3.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+diff-ledger = "src.main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
